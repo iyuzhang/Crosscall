@@ -1,0 +1,45 @@
+PASS 596517 libwebp-7.dll 664608 unchanged .text bytes libwebp.so.7 private ELF
+PASS 596517 libopenjp2-7.dll 444288 unchanged .text bytes libopenjp2.so.7 private ELF
+PASS 596517 libfreetype-6.dll 612128 unchanged .text bytes libass.so.9 private ELF
+PASS 596517 libogg-0.dll 20240 unchanged .text bytes libvorbis.so.0 private ELF
+PASS 596517 libdav1d-7.dll 1687216 unchanged .text bytes libdav1d.so.7 private ELF
+PASS 596517 libaom.dll 8378608 unchanged .text bytes libaom.so.3 private ELF
+PASS 596517 libfribidi-0.dll 48416 unchanged .text bytes libass.so.9 private ELF
+PASS 596517 libunibreak-7.dll 13200 unchanged .text bytes libass.so.9 private ELF
+PASS 596517 libopus-0.dll 382560 unchanged .text bytes libopus.so.0 private ELF
+PASS 596517 libvorbis-0.dll 98944 unchanged .text bytes libvorbis.so.0 private ELF
+PASS 596517 libass-9.dll 278592 unchanged .text bytes libass.so.9 private ELF
+PASS 596517 libvpx-1.dll 4102704 unchanged .text bytes libvpx.so.9 private ELF
+PASS 596517 libx264-164.dll 1766064 unchanged .text bytes libx264.so.164 private ELF
+PASS 596517 libtheoraenc-2.dll 186496 unchanged .text bytes libtheoraenc.so.1 private ELF
+PASS 596517 libsamplerate-0.dll 26544 unchanged .text bytes libsamplerate.so.0 private ELF
+PASS 596517 libspeex-1.dll 94696 unchanged .text bytes libspeex.so.1 private ELF
+PASS 596517 libsoxr.dll 302368 unchanged .text bytes libsoxr.so.0 private ELF
+PASS 596517 libmp3lame-0.dll 211552 unchanged .text bytes libmp3lame.so.0 private ELF
+PASS 596517 libtwolame-0.dll 81920 unchanged .text bytes libtwolame.so.0 private ELF
+PASS 596517 oggpack_readinit hardware hits 1 internal 0 TID [596517]
+PASS 596517 dav1d_get_picture hardware hits 1 internal 0 TID [597145]
+PASS 596517 FT_Load_Glyph hardware hits 1 internal 0 TID [596517]
+PASS 596517 fribidi_reorder_line hardware hits 1 internal 0 TID [596517]
+PASS 596517 WebPEncode hardware hits 1 internal 0 TID [596517]
+PASS 596517 opus_multistream_decode hardware hits 1 internal 0 TID [597146]
+PASS 596517 aom_codec_decode hardware hits 1 internal 0 TID [597147]
+PASS 596517 opj_encode hardware hits 1 internal 0 TID [596517]
+PASS 596517 vorbis_synthesis hardware hits 1 internal 0 TID [597148]
+PASS 596517 ass_render_frame hardware hits 1 internal 0 TID [596517]
+PASS 596517 set_linebreaks_utf32 hardware hits 1 internal 0 TID [596517]
+PASS 596517 vpx_codec_encode hardware hits 1 internal 0 TID [596517]
+PASS 596517 th_encode_ycbcr_in hardware hits 1 internal 0 TID [596517]
+PASS 596517 speex_encode_int hardware hits 1 internal 0 TID [596517]
+PASS 596517 src_process hardware hits 1 internal 0 TID [596517]
+PASS 596517 soxr_process hardware hits 1 internal 0 TID [596517]
+PASS 596517 lame_encode_buffer_float hardware hits 1 internal 0 TID [596517]
+PASS 596517 x264_encoder_encode hardware hits 1 internal 0 TID [596517]
+PASS 596517 twolame_encode_buffer_interleaved hardware hits 1 internal 0 TID [596517]
+PASS 19 active Windows images in one FFmpeg process
+PASS 596517 libtheoraenc-2.dll 186496 unchanged .text bytes libtheoraenc.so.1 private ELF
+PASS 596517 oggpackB_write to bridge hardware hits 1 internal 0 TID [596517]
+PASS 596517 oggpackB_write in libogg.so.0.8.5 hardware hits 1 internal 0 TID [596517]
+PASS libogg-0.dll resolved independently to Windows for Vorbis and Linux for Theora
+[Inferior 1 (process 596517) exited normally]
+PASS verified active destinations studio19

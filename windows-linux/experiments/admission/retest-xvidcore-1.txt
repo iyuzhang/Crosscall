@@ -1,0 +1,3 @@
+Crosscall xvid_global 1
+Crosscall signal_refused 2
+Crosscall xvid_encore 14

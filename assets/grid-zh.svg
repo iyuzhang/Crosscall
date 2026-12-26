@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="692" viewBox="0 0 1184 692" role="img">
+  <title>每次只切换一个库，哪些输出发生了变化？</title>
+  <rect x="0" y="0" width="1184" height="692" rx="18" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+  <text x="38" y="56" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#112339" text-anchor="start">每次只切换一个库，哪些输出发生了变化？</text>
+  <text x="40" y="99" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#3d5670" text-anchor="start">每行比较 256 对配置。数字表示解码后字节不同的对数。</text>
+  <text x="40" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="start">切换的库</text>
+  <text x="319" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">VP9</text>
+  <text x="469" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">Opus</text>
+  <text x="619" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">Theora</text>
+  <text x="769" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">MP3</text>
+  <text x="919" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">Speex</text>
+  <text x="1069" y="158" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3d5670" text-anchor="middle">WebP</text>
+  <text x="40" y="213" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">dav1d</text>
+  <rect x="248" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="182" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="213" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="265" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">Theora</text>
+  <rect x="248" y="234" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="234" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="234" width="142" height="45" rx="7" fill="#07685f" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">256</text>
+  <rect x="698" y="234" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="234" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="234" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="265" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="317" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">Opus</text>
+  <rect x="248" y="286" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="286" width="142" height="45" rx="7" fill="#07685f" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">256</text>
+  <rect x="548" y="286" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="286" width="142" height="45" rx="7" fill="#07685f" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">256</text>
+  <rect x="848" y="286" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="286" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="317" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="369" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">libsamplerate</text>
+  <rect x="248" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="338" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="369" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="421" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">SoXR</text>
+  <rect x="248" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="390" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="421" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="473" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">LAME</text>
+  <rect x="248" y="442" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="442" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="442" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="442" width="142" height="45" rx="7" fill="#07685f" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">256</text>
+  <rect x="848" y="442" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="442" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="473" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="525" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">libvpx</text>
+  <rect x="248" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="494" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="525" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="577" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">Speex</text>
+  <rect x="248" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="546" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="577" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <text x="40" y="629" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#142b43" text-anchor="start">WebP</text>
+  <rect x="248" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="319" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="398" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="469" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="548" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="619" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="698" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="769" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="848" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="919" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+  <rect x="998" y="598" width="142" height="45" rx="7" fill="#e2eaf2" stroke="none" stroke-width="1.5"/>
+  <text x="1069" y="629" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="23" font-weight="400" fill="#5a7087" text-anchor="middle">0</text>
+</svg>

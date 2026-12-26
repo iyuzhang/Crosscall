@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="416" viewBox="0 0 1184 416" role="img">
+  <title>一个 FFmpeg 进程，两种 Ogg 实现</title>
+  <rect x="0" y="0" width="1184" height="416" rx="18" fill="#111d2b" stroke="none" stroke-width="1.5"/>
+  <text x="40" y="55" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start">FFmpeg</text>
+  <text x="219" y="54" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#bfccd9" text-anchor="start">Linux  /  x86-64</text>
+  <text x="1144" y="54" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="22" font-weight="400" fill="#dcf4ff" text-anchor="end">PID 596517</text>
+  <path d="M40 84 L1144 84" fill="none" stroke="#415367" stroke-width="1"/>
+  <text x="42" y="126" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#afc4d9" text-anchor="start">Windows 调用方</text>
+  <text x="388" y="126" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#afc4d9" text-anchor="start">请求的库与函数</text>
+  <text x="820" y="126" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#afc4d9" text-anchor="start">实际命中的实现</text>
+  <rect x="40" y="151" width="279" height="100" rx="12" fill="#1e3043" stroke="none" stroke-width="1.5"/>
+  <text x="60" y="190" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Vorbis</text>
+  <text x="60" y="226" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#c8d8e8" text-anchor="start">libvorbis-0.dll</text>
+  <path d="M327 201 L373 201" fill="none" stroke="#a6bdd2" stroke-width="3"/>
+  <path d="M363 193 L377 201 L363 209 Z" fill="#a6bdd2"/>
+  <rect x="386" y="151" width="357" height="100" rx="12" fill="#19293a" stroke="#51677b" stroke-width="1.5"/>
+  <text x="406" y="192" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#ffffff" text-anchor="start">libogg-0.dll</text>
+  <text x="406" y="228" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="21" font-weight="400" fill="#cfdeeb" text-anchor="start">oggpack_readinit</text>
+  <path d="M753 201 L804 201" fill="none" stroke="#ffca82" stroke-width="3"/>
+  <path d="M794 193 L808 201 L794 209 Z" fill="#ffca82"/>
+  <rect x="818" y="151" width="326" height="100" rx="12" fill="#342d26" stroke="none" stroke-width="1.5"/>
+  <text x="838" y="190" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#ffca82" text-anchor="start">Windows · 直接调用</text>
+  <text x="838" y="227" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#ffffff" text-anchor="start">libogg-0.dll</text>
+  <rect x="40" y="275" width="279" height="100" rx="12" fill="#1e3043" stroke="none" stroke-width="1.5"/>
+  <text x="60" y="314" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Theora</text>
+  <text x="60" y="350" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="400" fill="#c8d8e8" text-anchor="start">libtheoraenc-2.dll</text>
+  <path d="M327 325 L373 325" fill="none" stroke="#a6bdd2" stroke-width="3"/>
+  <path d="M363 317 L377 325 L363 333 Z" fill="#a6bdd2"/>
+  <rect x="386" y="275" width="357" height="100" rx="12" fill="#19293a" stroke="#51677b" stroke-width="1.5"/>
+  <text x="406" y="316" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#ffffff" text-anchor="start">libogg-0.dll</text>
+  <text x="406" y="352" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="21" font-weight="400" fill="#cfdeeb" text-anchor="start">oggpackB_write</text>
+  <path d="M753 325 L804 325" fill="none" stroke="#6ce8cf" stroke-width="3"/>
+  <path d="M794 317 L808 325 L794 333 Z" fill="#6ce8cf"/>
+  <rect x="818" y="275" width="326" height="100" rx="12" fill="#133735" stroke="none" stroke-width="1.5"/>
+  <text x="838" y="314" font-family="Arial, Helvetica, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#6ce8cf" text-anchor="start">Linux · 经 ABI 适配</text>
+  <text x="838" y="351" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#ffffff" text-anchor="start">libogg.so.0</text>
+</svg>

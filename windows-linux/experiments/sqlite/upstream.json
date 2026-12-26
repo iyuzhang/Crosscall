@@ -1,0 +1,103 @@
+{
+  "release": {
+    "package": "sqlite-dll-win-x64-3550000.zip",
+    "url": "https://www.sqlite.org/2026/sqlite-dll-win-x64-3550000.zip",
+    "archive_sha3_256": "5f7a30b2c16df8173222e9f2d32713ee894c0b8bc71e378d5880043ed3820a14",
+    "archive_sha256": "7a33322371a02704554eace07eeb93d05f424533bd58ca4208c982d944e5e046",
+    "consumer": "/usr/lib/python3.12/lib-dynload/_sqlite3.cpython-312-x86_64-linux-gnu.so",
+    "dll": "sqlite3.dll",
+    "sha256": "1f6993a4eb45403b6bf7145a1f08193634aea21b69b84ee8ce5ce2861e7ac94d",
+    "from": "sqlite"
+  },
+  "comparisons": {
+    "memory": {
+      "version": "3.55.0",
+      "database": {
+        "file": "proj.db",
+        "bytes": 9105408,
+        "rows": 2056,
+        "epsg4326": "WGS 84",
+        "rows_sha256": "759a0340e2fbd2fa72922088d664e1b3e4d54fbee2cff486609a028509c7d4bb",
+        "quick_check": "ok"
+      },
+      "callbacks": 64,
+      "reads": 0,
+      "steps": 2079,
+      "lifecycle": {
+        "dll_process_attach": 1,
+        "dll_process_detach": 1,
+        "fiber_destructor": 2,
+        "data_page_readonly": 3,
+        "data_page_writable": 2,
+        "static_tls_enter": 22857,
+        "static_tls_leave": 22857,
+        "FlsAlloc": 2,
+        "FlsFree": 2,
+        "HeapAlloc": 81398,
+        "HeapFree": 81398,
+        "InitializeCriticalSection": 85,
+        "DeleteCriticalSection": 85,
+        "EnterCriticalSection": 21663,
+        "LeaveCriticalSection": 21663
+      }
+    },
+    "direct": {
+      "version": "3.55.0",
+      "database": {
+        "file": "proj.db",
+        "bytes": 9105408,
+        "rows": 2056,
+        "epsg4326": "WGS 84",
+        "rows_sha256": "759a0340e2fbd2fa72922088d664e1b3e4d54fbee2cff486609a028509c7d4bb",
+        "quick_check": "ok"
+      },
+      "callbacks": 64,
+      "reads": 4029,
+      "steps": 2079,
+      "lifecycle": {
+        "dll_process_attach": 1,
+        "dll_process_detach": 1,
+        "fiber_destructor": 2,
+        "data_page_readonly": 3,
+        "data_page_writable": 2,
+        "static_tls_enter": 22855,
+        "static_tls_leave": 22855,
+        "FlsAlloc": 2,
+        "FlsFree": 2,
+        "HeapAlloc": 5882,
+        "HeapFree": 5882,
+        "InitializeCriticalSection": 85,
+        "DeleteCriticalSection": 85,
+        "EnterCriticalSection": 21439,
+        "LeaveCriticalSection": 21439
+      }
+    }
+  },
+  "catalog": {
+    "result": "example: EPSG/4326 → WGS 84\nhash: ad4a1e1d0fa81f127fac23a81835f98921a657ee7751e29cfc4213e23bd5faee\nindex_depth: 2\nreentrant_queries: 8\nverified: 2056\n",
+    "hits": {
+      "sqlite3_step": 2073,
+      "mdb_get": 2057,
+      "yaml_parser_parse": 18504,
+      "sqlite3_result_text": 2056
+    },
+    "lifecycle": {
+      "dll_process_attach": 1,
+      "dll_process_detach": 1,
+      "fiber_destructor": 2,
+      "data_page_readonly": 3,
+      "data_page_writable": 2,
+      "static_tls_enter": 28810,
+      "static_tls_leave": 28810,
+      "FlsAlloc": 2,
+      "FlsFree": 2,
+      "HeapAlloc": 4401,
+      "HeapFree": 4401,
+      "InitializeCriticalSection": 85,
+      "DeleteCriticalSection": 85,
+      "EnterCriticalSection": 27501,
+      "LeaveCriticalSection": 27501
+    }
+  },
+  "denied": 2
+}

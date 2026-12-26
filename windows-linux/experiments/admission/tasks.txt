@@ -1,0 +1,12 @@
+yajl json_verify validate nested multilingual JSON and reject invalid JSON
+giflib giftext read dimensions and image count from a 2-frame GIF
+libimagequant pngquant quantize an RGB frame, independently decode and check error
+libcaca img2txt render an image as plain text without terminal escapes
+libmad madplay decode the one-second local MP3 and compare PCM with native
+zimg /usr/bin/ffmpeg zscale a frame to 160x96 and compare decoded pixels
+xvidcore /usr/bin/ffmpeg encode 12 MPEG-4 frames and compare independent decode
+chromaprint fpcalc compute the raw fingerprint of 15 seconds of looped test input
+hdf5 h5dump inspect the dimensions of Data.IR in a SOFA file
+libzip zipcmp compare the same and different XLSX files
+fftw fftw-wisdom generate and reload a 64-element complex transform plan
+pixman /usr/bin/pdftocairo rasterize the first PDF page and compare decoded pixels

@@ -1,0 +1,109 @@
+{
+  "columns": [
+    "sqlite",
+    "lmdb_py",
+    "yaml"
+  ],
+  "matches": 2056,
+  "results": [
+    {
+      "mask": "000",
+      "windows": [],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 0,
+        "mdb_get": 0,
+        "yaml_parser_parse": 0
+      }
+    },
+    {
+      "mask": "001",
+      "windows": [
+        "yaml"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 0,
+        "mdb_get": 0,
+        "yaml_parser_parse": 18504
+      }
+    },
+    {
+      "mask": "010",
+      "windows": [
+        "lmdb_py"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 0,
+        "mdb_get": 2057,
+        "yaml_parser_parse": 0
+      }
+    },
+    {
+      "mask": "011",
+      "windows": [
+        "lmdb_py",
+        "yaml"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 0,
+        "mdb_get": 2057,
+        "yaml_parser_parse": 18504
+      }
+    },
+    {
+      "mask": "100",
+      "windows": [
+        "sqlite"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 2073,
+        "mdb_get": 0,
+        "yaml_parser_parse": 0
+      }
+    },
+    {
+      "mask": "101",
+      "windows": [
+        "sqlite",
+        "yaml"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 2073,
+        "mdb_get": 0,
+        "yaml_parser_parse": 18504
+      }
+    },
+    {
+      "mask": "110",
+      "windows": [
+        "sqlite",
+        "lmdb_py"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 2073,
+        "mdb_get": 2057,
+        "yaml_parser_parse": 0
+      }
+    },
+    {
+      "mask": "111",
+      "windows": [
+        "sqlite",
+        "lmdb_py",
+        "yaml"
+      ],
+      "sha256": "d37062ce7077df0aba7b755b637f6879713d4d7e0aeb71c23d1c93ea62d72ba6",
+      "hits": {
+        "sqlite3_step": 2073,
+        "mdb_get": 2057,
+        "yaml_parser_parse": 18504
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "pdf": [
+    {
+      "windows": [],
+      "linux_calls": {
+        "deflate": 4
+      },
+      "sha256": "5a16d6083d6a6ebf6a1919b803468bfa06810c1fb079f99cfc8dce917fef7f2c",
+      "bytes": 1382430
+    },
+    {
+      "windows": [
+        "libpng16-16.dll"
+      ],
+      "linux_calls": {
+        "deflate": 4
+      },
+      "sha256": "5a16d6083d6a6ebf6a1919b803468bfa06810c1fb079f99cfc8dce917fef7f2c",
+      "bytes": 1382430
+    },
+    {
+      "windows": [
+        "zlib1.dll"
+      ],
+      "linux_calls": {
+        "deflate": 0
+      },
+      "sha256": "5a16d6083d6a6ebf6a1919b803468bfa06810c1fb079f99cfc8dce917fef7f2c",
+      "bytes": 1382430
+    },
+    {
+      "windows": [
+        "libpng16-16.dll",
+        "zlib1.dll"
+      ],
+      "linux_calls": {
+        "deflate": 0
+      },
+      "sha256": "5a16d6083d6a6ebf6a1919b803468bfa06810c1fb079f99cfc8dce917fef7f2c",
+      "bytes": 1382430
+    }
+  ],
+  "xml": [
+    {
+      "windows": [],
+      "linux_calls": {
+        "libiconv": 2
+      },
+      "sha256": "42dbfa25e8e3e061d37e39c29a1a5d60868d71bbb5a2001ac8e72e9f8e93e7b9",
+      "bytes": 53
+    },
+    {
+      "windows": [
+        "libiconv-2.dll"
+      ],
+      "linux_calls": {
+        "libiconv": 0
+      },
+      "sha256": "42dbfa25e8e3e061d37e39c29a1a5d60868d71bbb5a2001ac8e72e9f8e93e7b9",
+      "bytes": 53
+    },
+    {
+      "windows": [
+        "zlib1.dll"
+      ],
+      "linux_calls": {
+        "libiconv": 2
+      },
+      "sha256": "42dbfa25e8e3e061d37e39c29a1a5d60868d71bbb5a2001ac8e72e9f8e93e7b9",
+      "bytes": 53
+    },
+    {
+      "windows": [
+        "libiconv-2.dll",
+        "zlib1.dll"
+      ],
+      "linux_calls": {
+        "libiconv": 0
+      },
+      "sha256": "42dbfa25e8e3e061d37e39c29a1a5d60868d71bbb5a2001ac8e72e9f8e93e7b9",
+      "bytes": 53
+    }
+  ],
+  "theora": [
+    {
+      "windows": [],
+      "linux_calls": {
+        "oggpackB_write": 166301
+      },
+      "sha256": "1ffe11287f73d4cde4d728a5d79cc855882a18980373fe5f41df36b761180e7e",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libogg-0.dll"
+      ],
+      "linux_calls": {
+        "oggpackB_write": 0
+      },
+      "sha256": "1ffe11287f73d4cde4d728a5d79cc855882a18980373fe5f41df36b761180e7e",
+      "bytes": 1105920
+    }
+  ],
+  "libass": [
+    {
+      "windows": [],
+      "linux_calls": {
+        "fribidi_reorder_line": 10,
+        "set_linebreaks_utf32": 10
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libfribidi-0.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 0,
+        "set_linebreaks_utf32": 10
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libiconv-2.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 10,
+        "set_linebreaks_utf32": 10
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libunibreak-7.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 10,
+        "set_linebreaks_utf32": 0
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libfribidi-0.dll",
+        "libiconv-2.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 0,
+        "set_linebreaks_utf32": 10
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libfribidi-0.dll",
+        "libunibreak-7.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 0,
+        "set_linebreaks_utf32": 0
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libiconv-2.dll",
+        "libunibreak-7.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 10,
+        "set_linebreaks_utf32": 0
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    },
+    {
+      "windows": [
+        "libfribidi-0.dll",
+        "libiconv-2.dll",
+        "libunibreak-7.dll"
+      ],
+      "linux_calls": {
+        "fribidi_reorder_line": 0,
+        "set_linebreaks_utf32": 0
+      },
+      "sha256": "feba756464bfaf8666453f666a742c15b917d3687c7b292142cc3515a0a0ca56",
+      "bytes": 1105920
+    }
+  ]
+}

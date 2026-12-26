@@ -1,0 +1,66 @@
+{
+  "yajl": {
+    "status": "stopped",
+    "reason": "exit 78"
+  },
+  "giflib": {
+    "status": "stopped",
+    "reason": "exit 1"
+  },
+  "libimagequant": {
+    "status": "blocked",
+    "reasons": [
+      "33 provider symbols"
+    ]
+  },
+  "libcaca": {
+    "status": "blocked",
+    "reasons": [
+      "1 ELF declarations",
+      "2 provider symbols"
+    ]
+  },
+  "libmad": {
+    "status": "stopped",
+    "reason": "exit 127"
+  },
+  "zimg": {
+    "status": "blocked",
+    "reasons": [
+      "38 provider symbols"
+    ]
+  },
+  "xvidcore": {
+    "status": "build failed",
+    "reason": "CalledProcessError"
+  },
+  "chromaprint": {
+    "status": "blocked",
+    "reasons": [
+      "11 provider symbols"
+    ]
+  },
+  "hdf5": {
+    "status": "blocked",
+    "reasons": [
+      "53 ELF declarations",
+      "8 provider symbols"
+    ]
+  },
+  "libzip": {
+    "status": "blocked",
+    "reasons": [
+      "25 provider symbols"
+    ]
+  },
+  "fftw": {
+    "status": "blocked",
+    "reasons": [
+      "2 ELF declarations"
+    ]
+  },
+  "pixman": {
+    "status": "stopped",
+    "reason": "AssertionError"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "caller": "libtheoraenc-2.dll",
+  "requested": "libogg-0.dll",
+  "provider": "libogg.so.0",
+  "method": {
+    "signature": "vpui",
+    "records": {},
+    "symbol": "oggpackB_write",
+    "hooks": [],
+    "host_signature": "vpQi",
+    "transfer": {
+      "type": "oggpack_buffer",
+      "guest": 32,
+      "host": 40,
+      "fields": [
+        {
+          "name": "endbyte",
+          "mode": "signed",
+          "guest": 0,
+          "host": 0,
+          "in_bytes": 4,
+          "out_bytes": 8
+        },
+        {
+          "name": "endbit",
+          "mode": "bytes",
+          "guest": 4,
+          "host": 8,
+          "in_bytes": 4,
+          "out_bytes": 4
+        },
+        {
+          "name": "buffer",
+          "mode": "bytes",
+          "guest": 8,
+          "host": 16,
+          "in_bytes": 8,
+          "out_bytes": 8
+        },
+        {
+          "name": "ptr",
+          "mode": "bytes",
+          "guest": 16,
+          "host": 24,
+          "in_bytes": 8,
+          "out_bytes": 8
+        },
+        {
+          "name": "storage",
+          "mode": "signed",
+          "guest": 24,
+          "host": 32,
+          "in_bytes": 4,
+          "out_bytes": 8
+        }
+      ],
+      "size_arg": -1,
+      "action": "inout",
+      "family": 1,
+      "errors": {}
+    }
+  },
+  "reviewed_policy": {
+    "access": "inout",
+    "initialize": ".*_writeinit"
+  }
+}

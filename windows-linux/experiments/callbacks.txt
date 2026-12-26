@@ -1,0 +1,22 @@
+Linux Python pid=226429 tid=226429
+PASS zlib1.dll original .text 149264 bytes
+pid=226429 tid=226429 zlib1.dll!inflateBack
+pid=226429 tid=226429 crosscall.so!deliver buffer=buf1 n=32768
+pid=226429 tid=226429 libexpat.so.1.9.1!XML_Parse same-buffer=buf1 n=32768
+pid=226429 tid=226429 crosscall.so!deliver buffer=buf1 n=32768
+pid=226429 tid=226429 libexpat.so.1.9.1!XML_Parse same-buffer=buf1 n=32768
+pid=226429 tid=226429 crosscall.so!deliver buffer=buf1 n=24477
+pid=226429 tid=226429 libexpat.so.1.9.1!XML_Parse same-buffer=buf1 n=24477
+Windows zlib 1.4 -> Linux libexpat.so.1
+267 bytes compressed -> 90013 bytes XML -> 5001 elements (depth 2)
+Windows output callbacks=3, Linux returns=3
+PASS libexpat-1.dll original .text 198512 bytes
+pid=226429 tid=226429 libexpat-1.dll!XML_Parse
+pid=226429 tid=226429 crosscall.so!consume buffer=buf2 n=7
+pid=226429 tid=226429 libxxhash.so.0.8.2!XXH64_update same-buffer=buf2 n=7
+pid=226429 tid=226429 crosscall.so!consume buffer=buf3 n=1
+pid=226429 tid=226429 libxxhash.so.0.8.2!XXH64_update same-buffer=buf3 n=1
+pid=226429 tid=226429 crosscall.so!consume buffer=buf4 n=7
+pid=226429 tid=226429 libxxhash.so.0.8.2!XXH64_update same-buffer=buf4 n=7
+Windows expat_2.11.0 -> Linux libxxhash.so.0
+PASS both call chains, DLL return addresses, 6 matching buffer addresses and lengths, one PID/TID

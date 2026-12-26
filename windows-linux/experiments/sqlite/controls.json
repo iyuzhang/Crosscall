@@ -1,0 +1,455 @@
+{
+  "database": {
+    "native": {
+      "version": "3.45.1",
+      "result": {
+        "window": [
+          [
+            1,
+            1,
+            30
+          ],
+          [
+            2,
+            3,
+            30
+          ],
+          [
+            3,
+            5,
+            30
+          ],
+          [
+            4,
+            7,
+            30
+          ]
+        ],
+        "collation": [
+          [
+            "gamma"
+          ],
+          [
+            "beta"
+          ],
+          [
+            "alpha"
+          ]
+        ],
+        "cancelled_and_resumed": true,
+        "roundtrip": [
+          "杭州 • λ\u0000👋",
+          "00ff06",
+          4503599627370513,
+          -12.25,
+          null
+        ],
+        "nested_query": 63,
+        "database": {
+          "file": "proj.db",
+          "bytes": 9105408,
+          "rows": 2056,
+          "epsg4326": "WGS 84",
+          "rows_sha256": "759a0340e2fbd2fa72922088d664e1b3e4d54fbee2cff486609a028509c7d4bb",
+          "quick_check": "ok"
+        }
+      },
+      "calls": {}
+    },
+    "memory": {
+      "version": "3.55.0",
+      "result": {
+        "window": [
+          [
+            1,
+            1,
+            30
+          ],
+          [
+            2,
+            3,
+            30
+          ],
+          [
+            3,
+            5,
+            30
+          ],
+          [
+            4,
+            7,
+            30
+          ]
+        ],
+        "collation": [
+          [
+            "gamma"
+          ],
+          [
+            "beta"
+          ],
+          [
+            "alpha"
+          ]
+        ],
+        "cancelled_and_resumed": true,
+        "roundtrip": [
+          "杭州 • λ\u0000👋",
+          "00ff06",
+          4503599627370513,
+          -12.25,
+          null
+        ],
+        "nested_query": 63,
+        "database": {
+          "file": "proj.db",
+          "bytes": 9105408,
+          "rows": 2056,
+          "epsg4326": "WGS 84",
+          "rows_sha256": "759a0340e2fbd2fa72922088d664e1b3e4d54fbee2cff486609a028509c7d4bb",
+          "quick_check": "ok"
+        }
+      },
+      "calls": {
+        "sqlite3_libversion_number": 3,
+        "sqlite3_initialize": 1,
+        "InitializeSRWLock": 12,
+        "AcquireSRWLockExclusive": 164311,
+        "TryAcquireSRWLockExclusive": 164311,
+        "ReleaseSRWLockExclusive": 164311,
+        "InitializeCriticalSection": 2,
+        "EnterCriticalSection": 21645,
+        "LeaveCriticalSection": 21645,
+        "GetSystemInfo": 1,
+        "DeleteCriticalSection": 2,
+        "sqlite3_libversion": 1,
+        "sqlite3_threadsafe": 1,
+        "sqlite3_open_v2": 1,
+        "GetSystemTimeAsFileTime": 1,
+        "sqlite3_busy_timeout": 1,
+        "sqlite3_malloc64": 1,
+        "sqlite3_deserialize": 1,
+        "sqlite3_trace_v2": 2,
+        "compiled_callback_binding": 10,
+        "sqlite3_set_authorizer": 2,
+        "sqlite3_db_config": 2,
+        "typed_command": 2,
+        "sqlite3_create_function_v2": 3,
+        "sqlite3_limit": 10,
+        "sqlite3_prepare_v2": 10,
+        "host_callback": 64,
+        "sqlite3_stmt_busy": 19,
+        "sqlite3_reset": 20,
+        "sqlite3_bind_parameter_count": 10,
+        "sqlite3_bind_parameter_name": 11,
+        "sqlite3_bind_text": 4,
+        "callback_sentinel": 7,
+        "sqlite3_bind_blob": 1,
+        "sqlite3_bind_int64": 4,
+        "sqlite3_bind_double": 1,
+        "sqlite3_bind_null": 1,
+        "sqlite3_step": 2079,
+        "sqlite3_expanded_sql": 7,
+        "sqlite3_free": 7,
+        "sqlite3_value_type": 16,
+        "sqlite3_context_db_handle": 2,
+        "sqlite3_value_text": 1,
+        "sqlite3_value_bytes": 2,
+        "sqlite3_user_data": 22,
+        "sqlite3_result_text": 1,
+        "sqlite3_value_blob": 1,
+        "sqlite3_result_blob": 1,
+        "sqlite3_value_int64": 12,
+        "sqlite3_result_int64": 8,
+        "sqlite3_value_double": 1,
+        "sqlite3_result_double": 1,
+        "sqlite3_result_null": 1,
+        "sqlite3_column_count": 9,
+        "sqlite3_column_name": 17,
+        "sqlite3_last_insert_rowid": 9,
+        "sqlite3_data_count": 2069,
+        "sqlite3_column_type": 6193,
+        "sqlite3_column_text": 6175,
+        "sqlite3_column_bytes": 6176,
+        "sqlite3_column_blob": 1,
+        "sqlite3_column_int64": 15,
+        "sqlite3_column_double": 1,
+        "sqlite3_create_window_function": 1,
+        "sqlite3_create_collation_v2": 1,
+        "sqlite3_aggregate_context": 16,
+        "sqlite3_progress_handler": 2,
+        "sqlite3_errcode": 1,
+        "sqlite3_extended_errcode": 1,
+        "sqlite3_errmsg": 1,
+        "sqlite3_finalize": 10,
+        "sqlite3_close_v2": 1,
+        "threads_drained": 1
+      }
+    },
+    "direct": {
+      "version": "3.55.0",
+      "result": {
+        "window": [
+          [
+            1,
+            1,
+            30
+          ],
+          [
+            2,
+            3,
+            30
+          ],
+          [
+            3,
+            5,
+            30
+          ],
+          [
+            4,
+            7,
+            30
+          ]
+        ],
+        "collation": [
+          [
+            "gamma"
+          ],
+          [
+            "beta"
+          ],
+          [
+            "alpha"
+          ]
+        ],
+        "cancelled_and_resumed": true,
+        "roundtrip": [
+          "杭州 • λ\u0000👋",
+          "00ff06",
+          4503599627370513,
+          -12.25,
+          null
+        ],
+        "nested_query": 63,
+        "database": {
+          "file": "proj.db",
+          "bytes": 9105408,
+          "rows": 2056,
+          "epsg4326": "WGS 84",
+          "rows_sha256": "759a0340e2fbd2fa72922088d664e1b3e4d54fbee2cff486609a028509c7d4bb",
+          "quick_check": "ok"
+        }
+      },
+      "calls": {
+        "sqlite3_libversion_number": 3,
+        "sqlite3_initialize": 1,
+        "InitializeSRWLock": 12,
+        "AcquireSRWLockExclusive": 13185,
+        "TryAcquireSRWLockExclusive": 13185,
+        "ReleaseSRWLockExclusive": 13185,
+        "InitializeCriticalSection": 2,
+        "EnterCriticalSection": 21421,
+        "LeaveCriticalSection": 21421,
+        "GetSystemInfo": 1,
+        "DeleteCriticalSection": 2,
+        "sqlite3_libversion": 1,
+        "sqlite3_threadsafe": 1,
+        "sqlite3_open_v2": 1,
+        "MultiByteToWideChar": 4,
+        "GetFullPathNameW": 2,
+        "input_full_path": 1,
+        "WideCharToMultiByte": 2,
+        "GetFileAttributesExW": 1,
+        "CreateFileW": 1,
+        "input_readonly": 1,
+        "GetFileSizeEx": 1,
+        "ReadFile": 4029,
+        "input_read_at": 4029,
+        "GetSystemTimeAsFileTime": 1,
+        "sqlite3_busy_timeout": 1,
+        "sqlite3_trace_v2": 2,
+        "compiled_callback_binding": 10,
+        "sqlite3_set_authorizer": 2,
+        "sqlite3_db_config": 2,
+        "typed_command": 2,
+        "sqlite3_create_function_v2": 3,
+        "sqlite3_limit": 10,
+        "sqlite3_prepare_v2": 10,
+        "host_callback": 64,
+        "sqlite3_stmt_busy": 19,
+        "sqlite3_reset": 20,
+        "sqlite3_bind_parameter_count": 10,
+        "sqlite3_bind_parameter_name": 11,
+        "sqlite3_bind_text": 4,
+        "callback_sentinel": 7,
+        "sqlite3_bind_blob": 1,
+        "sqlite3_bind_int64": 4,
+        "sqlite3_bind_double": 1,
+        "sqlite3_bind_null": 1,
+        "sqlite3_step": 2079,
+        "sqlite3_expanded_sql": 7,
+        "sqlite3_free": 7,
+        "sqlite3_value_type": 16,
+        "sqlite3_context_db_handle": 2,
+        "sqlite3_value_text": 1,
+        "sqlite3_value_bytes": 2,
+        "sqlite3_user_data": 22,
+        "sqlite3_result_text": 1,
+        "sqlite3_value_blob": 1,
+        "sqlite3_result_blob": 1,
+        "sqlite3_value_int64": 12,
+        "sqlite3_result_int64": 8,
+        "sqlite3_value_double": 1,
+        "sqlite3_result_double": 1,
+        "sqlite3_result_null": 1,
+        "sqlite3_column_count": 9,
+        "sqlite3_column_name": 17,
+        "sqlite3_last_insert_rowid": 9,
+        "sqlite3_data_count": 2069,
+        "sqlite3_column_type": 6193,
+        "sqlite3_column_text": 6175,
+        "sqlite3_column_bytes": 6176,
+        "sqlite3_column_blob": 1,
+        "sqlite3_column_int64": 15,
+        "sqlite3_column_double": 1,
+        "sqlite3_create_window_function": 1,
+        "sqlite3_create_collation_v2": 1,
+        "sqlite3_aggregate_context": 16,
+        "sqlite3_progress_handler": 2,
+        "sqlite3_errcode": 1,
+        "sqlite3_extended_errcode": 1,
+        "sqlite3_errmsg": 1,
+        "sqlite3_finalize": 10,
+        "sqlite3_close_v2": 1,
+        "CloseHandle": 1,
+        "input_close": 1,
+        "threads_drained": 1
+      }
+    }
+  },
+  "markdown": {
+    "bytes": 224,
+    "sha256": "d284e104dd8060346dc23dfa2c75be29f5275a524509a1085efed926003b8461",
+    "calls": {
+      "cmark_version": 1,
+      "cmark_version_string": 1,
+      "cmark_markdown_to_html": 1
+    }
+  },
+  "pdf": {
+    "bytes": 1800,
+    "sha256": "448c753f8eee3d97f93ac839bc1ca53bec19a43cac3f910d07adc6369656b369",
+    "calls": {
+      "compiled_provider_binding": 20,
+      "ffi_provider_binding": 5,
+      "HPDF_New": 1,
+      "compiled_callback_binding": 1,
+      "object_registered": 4,
+      "HPDF_GetVersion": 1,
+      "HPDF_SetCompressionMode": 1,
+      "HPDF_AddPage": 2,
+      "HPDF_Page_SetWidth": 2,
+      "HPDF_Page_SetHeight": 2,
+      "HPDF_GetFont": 2,
+      "HPDF_Page_SetRGBFill": 48,
+      "HPDF_Page_Rectangle": 44,
+      "HPDF_Page_Fill": 44,
+      "HPDF_Page_BeginText": 2,
+      "HPDF_Page_SetFontAndSize": 4,
+      "HPDF_Page_TextOut": 4,
+      "HPDF_Page_EndText": 2,
+      "HPDF_GetError": 2,
+      "HPDF_SaveToStream": 1,
+      "deflateInit_": 2,
+      "record_open": 2,
+      "deflate": 4,
+      "deflateEnd": 2,
+      "record_close": 2,
+      "HPDF_GetStreamSize": 1,
+      "HPDF_ResetStream": 1,
+      "HPDF_ReadFromStream": 1,
+      "HPDF_Free": 1,
+      "object_retired": 4
+    },
+    "rendered_sha256": "5a16d6083d6a6ebf6a1919b803468bfa06810c1fb079f99cfc8dce917fef7f2c"
+  },
+  "sheet": {
+    "bytes": 6663,
+    "sha256": "64751bbb55032dfd8dbe3783652e3a02ba362088f2b5f505aa3f9181a1dbb6e8",
+    "calls": {
+      "compiled_provider_binding": 1,
+      "ffi_provider_binding": 3,
+      "workbook_new_opt": 1,
+      "object_registered": 4,
+      "workbook_add_worksheet": 2,
+      "workbook_add_format": 1,
+      "format_set_bold": 1,
+      "format_set_bg_color": 1,
+      "worksheet_write_string": 67,
+      "worksheet_set_column": 1,
+      "worksheet_write_number": 64,
+      "worksheet_write_formula_num": 1,
+      "workbook_close": 1,
+      "_stat64i32": 12,
+      "_open": 12,
+      "scratch_create": 12,
+      "_open_osfhandle": 12,
+      "_fdopen": 12,
+      "fwrite": 12469,
+      "WriteFile": 12466,
+      "deflateInit2_": 11,
+      "record_open": 11,
+      "fread": 23,
+      "scratch_read": 23,
+      "crc32": 11,
+      "deflate": 22,
+      "deflateEnd": 11,
+      "record_close": 11,
+      "_lseeki64": 23,
+      "fclose": 12,
+      "_close": 12,
+      "scratch_release": 12,
+      "InitializeCriticalSection": 2,
+      "EnterCriticalSection": 816,
+      "LeaveCriticalSection": 816,
+      "mbrtowc": 61,
+      "wcrtomb": 61,
+      "split_time": 2,
+      "strftime": 2,
+      "object_retired": 4
+    }
+  },
+  "xml": {
+    "bytes": 4613,
+    "sha256": "164b42ee0031cf29f4697fb748f7c49b4470b2a88065559d3556cb91140e9536",
+    "calls": {
+      "compiled_provider_binding": 8,
+      "xmlReadMemory": 1,
+      "InitOnceExecuteOnce": 10,
+      "InitOnceBeginInitialize": 10,
+      "InitializeCriticalSection": 8,
+      "BCryptGenRandom": 1,
+      "TlsAlloc": 1,
+      "InitOnceComplete": 1,
+      "TlsGetValue": 7,
+      "EnterCriticalSection": 11,
+      "LeaveCriticalSection": 11,
+      "TlsSetValue": 1,
+      "object_registered": 4,
+      "xmlXPathNewContext": 1,
+      "xmlXPathEvalExpression": 1,
+      "xmlXPathCastToNumber": 1,
+      "xmlOutputBufferCreateIO": 1,
+      "compiled_callback_binding": 1,
+      "xmlC14NDocSaveTo": 1,
+      "host_callback": 3,
+      "xmlOutputBufferClose": 1,
+      "object_retired": 4,
+      "xmlXPathFreeObject": 1,
+      "xmlXPathFreeContext": 1,
+      "xmlFreeDoc": 1,
+      "xmlCleanupParser": 1,
+      "DeleteCriticalSection": 7
+    }
+  }
+}

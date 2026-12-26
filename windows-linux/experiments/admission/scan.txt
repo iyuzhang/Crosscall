@@ -1,0 +1,43 @@
+yajl libyajl.so.2 ['json_verify'] 7 functions, 1 header pairs []
+   guarded client_functions=2 provider_functions=0
+giflib libgif.so.7 ['giftext'] 13 functions, 1 header pairs []
+libimagequant libimagequant.so.0 ['pngquant'] 26 functions, 1 header pairs ['33 provider symbols']
+    ntdll.dll 5 blocked ['NtCreateNamedPipeFile', 'NtOpenFile']
+    userenv.dll 1 blocked ['GetUserProfileDirectoryW']
+    ws2_32.dll 26 blocked ['GetHostNameW', 'WSACleanup']
+    bcryptprimitives.dll 1 blocked ['ProcessPrng']
+   guarded client_functions=1 provider_functions=0
+libcaca libcaca.so.0 ['img2txt'] 17 functions, 2 header pairs ['1 ELF declarations', '2 provider symbols']
+    caca_optarg unsupported data export: char *
+    zlib1.dll 2 blocked ['gzseek', 'gztell']
+libmad libmad.so.0 ['madplay'] 21 functions, 1 header pairs []
+   guarded client_functions=6 provider_functions=0
+    7 null-only ['mad_decoder_finish', 'mad_decoder_init', 'mad_decoder_run']
+zimg libzimg.so.2 ['libavfilter.so.9'] 7 functions, 1 header pairs ['38 provider symbols']
+    libgcc_s_seh-1.dll 1 blocked ['_Unwind_Resume']
+    libstdc++-6.dll 37 blocked ['_ZN9__gnu_cxx18__exchange_and_addEPVii', '_ZNKSt13runtime_error4whatEv']
+xvidcore libxvidcore.so.4 ['libavcodec.so.60'] 6 functions, 1 header pairs []
+chromaprint libchromaprint.so.1 ['libavformat.so.60', 'fpcalc'] 17 functions, 1 header pairs ['11 provider symbols']
+    libgcc_s_seh-1.dll 1 blocked ['_Unwind_Resume']
+    libstdc++-6.dll 10 blocked ['_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_disposeEv', '_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE6resizeEyc']
+hdf5 libhdf5_serial.so.103 ['h5dump'] 141 functions, 2 header pairs ['53 ELF declarations', '8 provider symbols']
+    H5Lget_info missing export, win
+    H5Literate missing export, win
+    H5Literate_by_name missing export, win
+    libwinpthread-1.dll 0 blocked []
+    shlwapi.dll 0 blocked []
+    libsz-2.dll 3 blocked ['SZ_BufftoBuffCompress', 'SZ_BufftoBuffDecompress']
+    libz-ng2.dll 5 blocked ['zng_compress2', 'zng_compressBound']
+   guarded client_functions=9 provider_functions=2
+    2 null-only ['H5Oget_info2', 'H5Oget_info_by_name2']
+libzip libzip.so.4 ['zipcmp'] 16 functions, 2 header pairs ['25 provider symbols']
+    libbz2-1.dll 6 blocked ['BZ2_bzCompress', 'BZ2_bzCompressEnd']
+    liblzma-5.dll 7 blocked ['lzma_alone_decoder', 'lzma_alone_encoder']
+    zlib1.dll 0 blocked []
+    libzstd.dll 12 blocked ['ZSTD_compressBound', 'ZSTD_compressStream']
+fftw libfftw3.so.3 ['libfftw3_threads.so.3', 'fftw-wisdom'] 78 functions, 0 header pairs ['2 ELF declarations']
+    fftw_mksolver_ct_hook missing win, linux
+    fftw_mksolver_hc2hc_hook missing win, linux
+   guarded client_functions=78 provider_functions=0
+pixman libpixman-1.so.0 ['libcairo.so.2'] 53 functions, 1 header pairs []
+    16 null-only ['pixman_image_set_clip_region32', 'pixman_region32_contains_point', 'pixman_region32_contains_rectangle']

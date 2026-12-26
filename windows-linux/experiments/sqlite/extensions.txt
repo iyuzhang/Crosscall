@@ -1,0 +1,18 @@
+.load ./build/sqwin.so
+.open file::memory:?vfs=sqwin
+.load ./fixtures/0.30.0/math.dll
+.load ./fixtures/0.30.0/text.dll
+.load ./fixtures/0.30.0/regexp.dll
+PASS text.dll .text all 33664 bytes
+PASS regexp.dll .text all 264368 bytes
+PASS math.dll .text all 10944 bytes
+HIT fn_reverse pid=193289 tid=193289
+HIT fn_capture pid=193289 tid=193289
+HIT ___chkstk_ms pid=193289 tid=193289
+HIT fn_reverse pid=193289 tid=193289
+HIT fn_capture pid=193289 tid=193289
+HIT ___chkstk_ms pid=193289 tid=193289
+HIT math1Func pid=193289 tid=193289
+SELECT math_sqrt(regexp_substr(text_reverse('18号'), '[0-9]+')) AS result;
+│ 9.0    │
+PASS Windows text, PCRE2, stack probe and math instructions in the original CLI

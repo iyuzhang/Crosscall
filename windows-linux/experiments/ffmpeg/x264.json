@@ -1,0 +1,65 @@
+{
+  "original": "libx264-165.dll",
+  "missing": [
+    "x264_encoder_open_164"
+  ],
+  "alternate": "libx264-164.dll",
+  "trials": [
+    {
+      "requested": 1,
+      "workers": 0,
+      "psnr_db": 46.3402,
+      "bytes": 30540,
+      "decoded_sha256": "825f738ead9ac537de97770821e4a178cae121a5bf6bdb83e852c246dcc34224",
+      "identical": true
+    },
+    {
+      "requested": 2,
+      "workers": 3,
+      "psnr_db": 46.3402,
+      "bytes": 30540,
+      "decoded_sha256": "825f738ead9ac537de97770821e4a178cae121a5bf6bdb83e852c246dcc34224",
+      "identical": true
+    },
+    {
+      "requested": 3,
+      "workers": 4,
+      "psnr_db": 46.3408,
+      "bytes": 30540,
+      "decoded_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "identical": true
+    },
+    {
+      "requested": 4,
+      "workers": 5,
+      "psnr_db": 46.3408,
+      "bytes": 30540,
+      "decoded_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "identical": true
+    },
+    {
+      "requested": 6,
+      "workers": 7,
+      "psnr_db": 46.3408,
+      "bytes": 30540,
+      "decoded_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "identical": true
+    },
+    {
+      "requested": 8,
+      "workers": 9,
+      "psnr_db": 46.3408,
+      "bytes": 30540,
+      "decoded_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "identical": true
+    },
+    {
+      "requested": 4,
+      "workers": 5,
+      "psnr_db": 46.3408,
+      "bytes": 30540,
+      "decoded_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "identical": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+native yajl {'valid': 1, 'rejected': 1, 'matches': True}
+native giflib {'width': 320, 'height': 192, 'frames': 2, 'matches': True}
+native libimagequant {'palette': 128, 'rgb_psnr': 41.55, 'matches': True}
+native libcaca {'width': 48, 'height': 20, 'plain_text_sha256': 'eeaf6168cc52cdb5f998372f1fe155576f1250f28d2d1c493c7cbfb466fedf06', 'matches': True}
+native libmad {'samples': 49536, 'matches': True}
+native zimg {'width': 160, 'height': 96, 'matches': True}
+native xvidcore {'frames': 12, 'psnr': 46.52, 'matches': True}
+native chromaprint {'entries': 100, 'matches': True}
+native hdf5 {'shape': [710, 2, 512], 'matches': True}
+native libzip {'equal': 1, 'different': 1, 'matches': True}
+native fftw {'length': 64, 'reload': True, 'invalid_rejected': True, 'matches': True}
+native pixman {'rgb_bytes': 691200, 'matches': True}
+PASS all 12 native controls

@@ -1,0 +1,63 @@
+wave,case,consumer,candidate,initial,later
+1,sqlite,CPython _sqlite3,libsqlite3-0.dll,not passed,pass
+1,markdown,Perl CommonMark,libcmark.dll,pass,pass
+1,pdf,pdf (test client),libhpdf.dll,not passed,pass
+1,sheet,sheet (test client),libxlsxwriter.dll,not passed,pass
+1,xml,xml (test client),libxml2-16.dll,not passed,pass
+1,opus,ffmpeg,libopus-0.dll,not passed,pass
+1,theora,ffmpeg,libtheoraenc-2.dll,not passed,pass
+1,av1,ffmpeg,libdav1d-7.dll,not passed,pass
+2,lmdb,mdb_stat,liblmdb.dll,not passed,blocked
+2,yaml,_yaml.cpython-312-x86_64-linux-gnu.so,libyaml.dll,not passed,pass
+2,html,tidy,libtidy.dll,not passed,pass
+2,json,json_doc (test client),libcjson-1.dll,not passed,pass
+2,flac,flac,libFLAC.dll,not passed,pass
+2,speex,ffmpeg,libspeex-1.dll,not passed,pass
+2,mp3,ffmpeg,libmp3lame-0.dll,not passed,pass
+2,soxr,ffmpeg,libsoxr.dll,not passed,pass
+2,samplerate,ffmpeg,libsamplerate-0.dll,not passed,pass
+2,webp,ffmpeg,libwebp-7.dll,not passed,pass
+2,vp9,ffmpeg,libvpx-1.dll,not passed,pass
+3,db,db5.3_dump,libdb-6.2.dll,stopped,stopped
+3,fribidi,fribidi,libfribidi-0.dll,blocked,pass
+3,jansson,jshon,libjansson-4.dll,stopped,pass
+3,libexif,exif,libexif-12.dll,blocked,pass
+3,libstemmer,stemwords,no DLL,blocked,blocked
+3,twolame,ffmpeg,libtwolame-0.dll,stopped,pass
+3,wavpack,wavpack,libwavpack-1.dll,stopped,pass
+3,libopenmpt,ffmpeg,libopenmpt-0.dll,blocked,blocked
+3,libass,ffmpeg,libass-9.dll,blocked,pass
+4,gdbm,gdbm_dump,libgdbm-6.dll,blocked,pass
+4,qrencode,qrencode,libqrencode-4.dll,stopped,pass
+4,uchardet,uchardet,libuchardet.dll,blocked,blocked
+4,oniguruma,jq,libonig-5.dll,blocked,pass
+4,pcre2,grep,libpcre2-8-0.dll,stopped,pass
+4,libbs2b,ffmpeg,no DLL,blocked,blocked
+4,libvorbis,ffmpeg,libvorbis-0.dll,stopped,pass
+4,aom,ffmpeg,libaom.dll,blocked,pass
+4,openjpeg2,ffmpeg,libopenjp2-7.dll,blocked,pass
+4,libx264,ffmpeg,libx264-165.dll,blocked,blocked
+5,gsm,ffmpeg,libgsm.dll,pass,pass
+5,shine,ffmpeg,libshine-4.dll,stopped,stopped
+5,libdmtx,dmtxwrite,libdmtx-0.dll,baseline failed,baseline failed
+5,lcms2,transicc,liblcms2-2.dll,pass,pass
+5,libmagic,file,libmagic-1.dll,blocked,pass
+5,libxslt,xsltproc,libxslt-1.dll,blocked,blocked
+5,zbar,zbarimg,libzbar-0.dll,blocked,pass
+5,libsndfile,sndfile-info,libsndfile-1.dll,blocked,pass
+5,libavif,avifenc,libavif-16.dll,blocked,blocked
+5,libmysofa,ffmpeg,libmysofa.dll,stopped,pass
+5,zint,zint,libzint.dll,stopped,stopped
+5,opusfile,opusdec,libopusfile-0.dll,blocked,pass
+6,yajl,json_verify,libyajl.dll,stopped,individual pass
+6,giflib,giftext,libgif-7.dll,stopped,individual pass
+6,libimagequant,pngquant,libimagequant.dll,blocked,unresolved
+6,libcaca,img2txt,libcaca-0.dll,blocked,unresolved
+6,libmad,madplay,libmad-0.dll,stopped,unresolved
+6,zimg,ffmpeg,libzimg-2.dll,blocked,unresolved
+6,xvidcore,ffmpeg,xvidcore.dll,build failed,individual pass
+6,chromaprint,fpcalc,libchromaprint.dll,blocked,unresolved
+6,hdf5,h5dump,libhdf5-320.dll,blocked,unresolved
+6,libzip,zipcmp,libzip.dll,blocked,unresolved
+6,fftw,fftw-wisdom,libfftw3-3.dll,blocked,unresolved
+6,pixman,pdftocairo,libpixman-1-0.dll,stopped,individual pass

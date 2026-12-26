@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.deb
+*.zip
+*.zst
+build/

@@ -1,0 +1,170 @@
+{
+  "yajl": {
+    "package": "mingw-w64-ucrt-x86_64-yajl-2.1.0-3-any.pkg.tar.zst",
+    "archive_sha256": "a43570865e93cd9dd3fdb152234364ea3c8ed4b63e0abb42a7667239d70371b0",
+    "consumer": "json_verify",
+    "workload": "validate nested multilingual JSON and reject invalid JSON",
+    "dll": "libyajl.dll",
+    "sha256": "737c49b3f0b975223b618d254cf0fc463bf850c56a7d6eb18b1c8692d0a83f77",
+    "selection": {
+      "member": "ucrt64/bin/libyajl.dll",
+      "matches": 7,
+      "soname": "libyajl.so.2",
+      "count": 1
+    }
+  },
+  "giflib": {
+    "package": "mingw-w64-ucrt-x86_64-giflib-6.1.3-2-any.pkg.tar.zst",
+    "archive_sha256": "13454826342505ddff8f38e2646bb1ce70ad3356778a8a0142815e6e4ac2ec4e",
+    "consumer": "giftext",
+    "workload": "read dimensions and image count from a 2-frame GIF",
+    "dll": "libgif-7.dll",
+    "sha256": "eb096285acdc63398c006340526ce76f5bab75b5358c46e3d1a84cddcf288255",
+    "selection": {
+      "member": "ucrt64/bin/libgif-7.dll",
+      "matches": 13,
+      "soname": "libgif.so.7",
+      "count": 1
+    }
+  },
+  "libimagequant": {
+    "package": "mingw-w64-ucrt-x86_64-libimagequant-4.4.1-1-any.pkg.tar.zst",
+    "archive_sha256": "8966b692f5cc1b7c2f97ca045075334d4972eefcb03832b6723e1bbe8e5f79e7",
+    "consumer": "pngquant",
+    "workload": "quantize an RGB frame, independently decode and check error",
+    "dll": "libimagequant.dll",
+    "sha256": "85e1f08763af4a26af4986cf55a9bdafb6e58c94357a2e8c99755ae98b754bc1",
+    "selection": {
+      "member": "ucrt64/bin/libimagequant.dll",
+      "matches": 26,
+      "soname": "libimagequant.so.0",
+      "count": 1
+    }
+  },
+  "libcaca": {
+    "package": "mingw-w64-ucrt-x86_64-libcaca-0.99.beta20-8-any.pkg.tar.zst",
+    "archive_sha256": "fd2e0dd4f64179155aee7f6ef814ad1ccf460c775713025ab896e2df4769e712",
+    "consumer": "img2txt",
+    "workload": "render an image as plain text without terminal escapes",
+    "dll": "libcaca-0.dll",
+    "sha256": "4ab7b69e156b77a76776237ad37054dc9558f18dc2cd4a9c2a4287a8811002b2",
+    "selection": {
+      "member": "ucrt64/bin/libcaca-0.dll",
+      "matches": 18,
+      "soname": "libcaca.so.0",
+      "count": 2
+    }
+  },
+  "libmad": {
+    "package": "mingw-w64-ucrt-x86_64-libmad-0.15.1b-5-any.pkg.tar.zst",
+    "archive_sha256": "d932e7a5097497c443bc56a1f0e63ee538869889ef2aa002eaf9e047813fdf02",
+    "consumer": "madplay",
+    "workload": "decode the one-second local MP3 and compare PCM with native",
+    "dll": "libmad-0.dll",
+    "sha256": "15db1d0e388fb7d766e9a81fc05a7ffa7d4b0e7a7de90dc06a1f839bd21a857b",
+    "selection": {
+      "member": "ucrt64/bin/libmad-0.dll",
+      "matches": 21,
+      "soname": "libmad.so.0",
+      "count": 1
+    }
+  },
+  "zimg": {
+    "package": "mingw-w64-ucrt-x86_64-zimg-3.0.6-3-any.pkg.tar.zst",
+    "archive_sha256": "add647f0b898696b7369098a0779e6df4499de20080b6888ada565ac987cef26",
+    "consumer": "ffmpeg",
+    "workload": "zscale a frame to 160x96 and compare decoded pixels",
+    "dll": "libzimg-2.dll",
+    "sha256": "99625f39de8de654a90077362aafaa4e565c97908b39c0e9614562f9dfb57200",
+    "selection": {
+      "member": "ucrt64/bin/libzimg-2.dll",
+      "matches": 7,
+      "soname": "libzimg.so.2",
+      "count": 1
+    }
+  },
+  "xvidcore": {
+    "package": "mingw-w64-ucrt-x86_64-xvidcore-1.3.7-5-any.pkg.tar.zst",
+    "archive_sha256": "4aa825b97f073dafc328e0c1f6e7d2574b42dc0c0e91eb71f908ded6926a1284",
+    "consumer": "ffmpeg",
+    "workload": "encode 12 MPEG-4 frames and compare independent decode",
+    "dll": "xvidcore.dll",
+    "sha256": "5107ab029f4f06a5a360ac769c20a150d4bd1a1922575517b9054768ff219611",
+    "selection": {
+      "member": "ucrt64/bin/xvidcore.dll",
+      "matches": 6,
+      "soname": "libxvidcore.so.4",
+      "count": 1
+    }
+  },
+  "chromaprint": {
+    "package": "mingw-w64-ucrt-x86_64-chromaprint-1.6.2-1-any.pkg.tar.zst",
+    "archive_sha256": "0f68fbfe6621a9681aca96ad1d3a75acfafd2bde9dbd13966205f6c5f90bbd81",
+    "consumer": "fpcalc",
+    "workload": "compute the raw fingerprint of 15 seconds of looped test input",
+    "dll": "libchromaprint.dll",
+    "sha256": "5edbcb5cc0507386a8d19eafdc894470a3d4f6d111464a341c0fb8f83e4aceef",
+    "selection": {
+      "member": "ucrt64/bin/libchromaprint.dll",
+      "matches": 17,
+      "soname": "libchromaprint.so.1",
+      "count": 1
+    }
+  },
+  "hdf5": {
+    "package": "mingw-w64-ucrt-x86_64-hdf5-2.3.0-2-any.pkg.tar.zst",
+    "archive_sha256": "16f26e4575f12af586e6e16487b3c68a9e9fe1f63e1feed8ecf77f44b50834cb",
+    "consumer": "h5dump",
+    "workload": "inspect the dimensions of Data.IR in a SOFA file",
+    "dll": "libhdf5-320.dll",
+    "sha256": "d031337f89eb293163e5230276a7948c82651d143d4cd0ae713f317e99a44c0a",
+    "selection": {
+      "member": "ucrt64/bin/libhdf5-320.dll",
+      "matches": 189,
+      "soname": "libhdf5_serial.so.103",
+      "count": 9
+    }
+  },
+  "libzip": {
+    "package": "mingw-w64-ucrt-x86_64-libzip-1.12.1-1-any.pkg.tar.zst",
+    "archive_sha256": "77fd59f31beb00bd7871a387bd0610c863d3c6cf9505344b4a6cd90e7521063e",
+    "consumer": "zipcmp",
+    "workload": "compare the same and different XLSX files",
+    "dll": "libzip.dll",
+    "sha256": "f55da9e1f87309b7f882c9f08839595b6732af783771b4d378ca2ffe75218815",
+    "selection": {
+      "member": "ucrt64/bin/libzip.dll",
+      "matches": 16,
+      "soname": "libzip.so.4",
+      "count": 1
+    }
+  },
+  "fftw": {
+    "package": "mingw-w64-ucrt-x86_64-fftw-3.3.11-2-any.pkg.tar.zst",
+    "archive_sha256": "8bcffc286600ae011726e9356f19ea8afba0a622427c77e89b5a09ecce252d95",
+    "consumer": "fftw-wisdom",
+    "workload": "generate and reload a 64-element complex transform plan",
+    "dll": "libfftw3-3.dll",
+    "sha256": "0d600147b2479b83a5f437d3f8033e3607addb1bbd0c95f522d933564a2c7485",
+    "selection": {
+      "member": "ucrt64/bin/libfftw3-3.dll",
+      "matches": 80,
+      "soname": "libfftw3.so.3",
+      "count": 9
+    }
+  },
+  "pixman": {
+    "package": "mingw-w64-ucrt-x86_64-pixman-0.46.4-3-any.pkg.tar.zst",
+    "archive_sha256": "4c01b986563d2b5f7ad6fcec2d0ec9915d2f242ddac5eacddc19971964241cc5",
+    "consumer": "pdftocairo",
+    "workload": "rasterize the first PDF page and compare decoded pixels",
+    "dll": "libpixman-1-0.dll",
+    "sha256": "12e693d94829f013e0bd7c042b30998b20e91ece7b6f4d5f075ddbb58b373c92",
+    "selection": {
+      "member": "ucrt64/bin/libpixman-1-0.dll",
+      "matches": 53,
+      "soname": "libpixman-1.so.0",
+      "count": 1
+    }
+  }
+}

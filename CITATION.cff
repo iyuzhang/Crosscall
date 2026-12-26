@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite the Crosscall research notes and link to the exact commit you used."
+title: "Crosscall · Windows DLLs inside Linux processes"
+authors:
+  - name: "iyuzhang"
+    website: "https://github.com/iyuzhang"
+repository-code: "https://github.com/iyuzhang/Crosscall"
+url: "https://github.com/iyuzhang/Crosscall/tree/main/windows-linux"
+date-released: "2026-12-26"
+abstract: >-
+  Experimental results from loading Windows x64 DLLs into Linux x86-64
+  processes, with per-caller dependency selection. Includes bilingual notes,
+  FFmpeg and SQLite measurements, first-run failures, and an offline checker
+  for the published records.
+keywords:
+  - binary compatibility
+  - Windows DLL
+  - Linux
+  - application binary interface
+  - FFmpeg
+  - SQLite

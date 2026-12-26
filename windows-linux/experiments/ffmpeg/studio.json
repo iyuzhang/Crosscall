@@ -1,0 +1,135 @@
+{
+  "selected": [
+    "av1",
+    "theora",
+    "opus",
+    "samplerate",
+    "soxr",
+    "mp3",
+    "vp9",
+    "speex",
+    "webp",
+    "libass",
+    "aom",
+    "libvorbis",
+    "x264",
+    "twolame",
+    "openjpeg2"
+  ],
+  "outputs": [
+    "main.webm",
+    "secondary.mkv",
+    "voice.spx",
+    "frame.webp",
+    "archive.mkv",
+    "frame.j2k"
+  ],
+  "streams": [
+    {
+      "file": "main.webm",
+      "codec": "vp9",
+      "frames": 12,
+      "psnr_db": null,
+      "identical": true,
+      "sha256": "6f6e09732691defab2a0445e080cc7ba6d8f7a6ec265d442109d31dc2ef03c4e",
+      "linux_sha256": "6f6e09732691defab2a0445e080cc7ba6d8f7a6ec265d442109d31dc2ef03c4e"
+    },
+    {
+      "file": "main.webm",
+      "codec": "opus",
+      "sample_values": 48000,
+      "correlation": 0.9999890741,
+      "identical": false,
+      "sha256": "36bd648bf817dad9456002e3890dc515f1828534efc87082af1ce6d0b092f6e7",
+      "linux_sha256": "4fcc1875c1f8ccbe04f516767d7262e68aafaf342d4ec19c94ec84a4c4b61f06"
+    },
+    {
+      "file": "secondary.mkv",
+      "codec": "theora",
+      "frames": 12,
+      "psnr_db": 42.2335,
+      "identical": false,
+      "sha256": "1ffe11287f73d4cde4d728a5d79cc855882a18980373fe5f41df36b761180e7e",
+      "linux_sha256": "95e29aa520078e1e6d520c03da3ba0e2adfda43241ff79d1d00104cc7255dce2"
+    },
+    {
+      "file": "secondary.mkv",
+      "codec": "mp3",
+      "sample_values": 45205,
+      "correlation": 0.9999981028,
+      "identical": false,
+      "sha256": "8e356f7cf413f0d15f8c1e039c8d2dfd0a8abd9531903f6779fc3378423ec78a",
+      "linux_sha256": "b471f914ae2df5d0772dd2c2c6898f358853ec124ab9775b4484691765cb329f"
+    },
+    {
+      "file": "voice.spx",
+      "codec": "speex",
+      "sample_values": 16000,
+      "correlation": 1.0,
+      "identical": true,
+      "sha256": "9430983d1966d0211725289d4ed2bfdfa264bc4e4a19f8d19d14454342e62891",
+      "linux_sha256": "9430983d1966d0211725289d4ed2bfdfa264bc4e4a19f8d19d14454342e62891"
+    },
+    {
+      "file": "frame.webp",
+      "codec": "webp",
+      "frames": 1,
+      "psnr_db": null,
+      "identical": true,
+      "sha256": "96c79e1848202e09b26edaee19d71eb7394375cf026326cecf2b20c1a70f2228",
+      "linux_sha256": "96c79e1848202e09b26edaee19d71eb7394375cf026326cecf2b20c1a70f2228"
+    },
+    {
+      "file": "archive.mkv",
+      "codec": "h264",
+      "frames": 12,
+      "psnr_db": null,
+      "identical": true,
+      "sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50",
+      "linux_sha256": "3a7708e605cdf2574d44926969ef1839d6afb9dfbc2d74d30513875250081a50"
+    },
+    {
+      "file": "archive.mkv",
+      "codec": "mp2",
+      "sample_values": 96768,
+      "correlation": 0.9999999761,
+      "identical": false,
+      "sha256": "de0dc01b6a49e085a441d32486ff73a1b010f30287e1c43c59eff34e12554eaa",
+      "linux_sha256": "187d01bcf04400e26755b18538609faf4ffabef72571a58d5a9c7e2c01c2fb71"
+    },
+    {
+      "file": "frame.j2k",
+      "codec": "jpeg2000",
+      "frames": 1,
+      "psnr_db": null,
+      "identical": true,
+      "sha256": "bd139592ba2904f9958f8a807f8dbc1663cde409399cc3cfaa4d30c7b44030d3",
+      "linux_sha256": "bd139592ba2904f9958f8a807f8dbc1663cde409399cc3cfaa4d30c7b44030d3"
+    }
+  ],
+  "workers": 8,
+  "exact": 5,
+  "calls": {
+    "av1": 14,
+    "theora": 12,
+    "opus": 52,
+    "samplerate": 98,
+    "soxr": 25,
+    "mp3": 39,
+    "vp9": 25,
+    "speex": 50,
+    "webp": 1,
+    "libass": 12,
+    "aom": 13,
+    "libvorbis": 50,
+    "x264": 28,
+    "twolame": 42,
+    "openjpeg2": 1
+  },
+  "links": {
+    "libass": [
+      "libfribidi-0.dll",
+      "libunibreak-7.dll"
+    ]
+  }
+}

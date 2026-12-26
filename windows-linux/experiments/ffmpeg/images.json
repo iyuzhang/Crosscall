@@ -1,0 +1,173 @@
+[
+  {
+    "profile": "av1",
+    "role": "root",
+    "dll": "libdav1d-7.dll",
+    "probe": "dav1d_get_picture",
+    "package": "mingw-w64-ucrt-x86_64-dav1d-1.5.5-1-any.pkg.tar.zst",
+    "archive_sha256": "9c52b6d0beb6f1b82107be11d7f98be5b8132b00c787949eba59d5cddc415b84",
+    "sha256": "4f58c005ecc51dd689fca1670ed7fbcc090abc6c424babc30ca3a186e699b960"
+  },
+  {
+    "profile": "theora",
+    "role": "root",
+    "dll": "libtheoraenc-2.dll",
+    "probe": "th_encode_ycbcr_in",
+    "package": "mingw-w64-ucrt-x86_64-libtheora-1.2.0-2-any.pkg.tar.zst",
+    "archive_sha256": "c02d4c2dd88103e1689e4b873b1d1b0f8550378717dcee1a6044f9986b8f99a5",
+    "sha256": "7a5d446c27846462d5152238377a29654634def737434b2b4af8708f03d25098"
+  },
+  {
+    "profile": "opus",
+    "role": "root",
+    "dll": "libopus-0.dll",
+    "probe": "opus_multistream_decode",
+    "package": "mingw-w64-ucrt-x86_64-opus-1.6.1-2-any.pkg.tar.zst",
+    "archive_sha256": "bb114bcf26225f50f874497ebfd6b8224fff2a20bda3f8ee45cd07ce5f02657b",
+    "sha256": "e747edad6bf02cf5cdcce417b95be3b7ba108f93df1b024778be5d73fa6dae39"
+  },
+  {
+    "profile": "samplerate",
+    "role": "root",
+    "dll": "libsamplerate-0.dll",
+    "probe": "src_process",
+    "package": "mingw-w64-ucrt-x86_64-libsamplerate-0.2.2-1-any.pkg.tar.zst",
+    "archive_sha256": "05a678fb77cc8787e4073907b36357dd985fe06788adc8cc3216a851ee243bf8",
+    "sha256": "4f7f9b2ecea84bb8f5b27c8f36e85e8a100663c745ac25e82a512f485b663ac7"
+  },
+  {
+    "profile": "soxr",
+    "role": "root",
+    "dll": "libsoxr.dll",
+    "probe": "soxr_process",
+    "package": "mingw-w64-ucrt-x86_64-libsoxr-0.1.3-6-any.pkg.tar.zst",
+    "archive_sha256": "29ace511f4ca8c2f58a218837478eb15b99246690849ef8e6d679cc7fc70fe69",
+    "sha256": "47f6a0fbaa08f7ba38b051de741ebc7a2613bfb3ed276ebbe6fbafb6ee47b445"
+  },
+  {
+    "profile": "mp3",
+    "role": "root",
+    "dll": "libmp3lame-0.dll",
+    "probe": "lame_encode_buffer_float",
+    "package": "mingw-w64-ucrt-x86_64-lame-4.1-1-any.pkg.tar.zst",
+    "archive_sha256": "62680c16fdcc8f1498551c9fca8996852de020af3e6294ee291781214a9520c0",
+    "sha256": "5aa031caa26fbd87340bd0d60feb298680088a6ba10f617143ea7cf74a13ad0e"
+  },
+  {
+    "profile": "vp9",
+    "role": "root",
+    "dll": "libvpx-1.dll",
+    "probe": "vpx_codec_encode",
+    "package": "mingw-w64-ucrt-x86_64-libvpx-1.17.0-1-any.pkg.tar.zst",
+    "archive_sha256": "8ff6919dbb88ea26ce28d22fd81d6f0d6e200cf56a4dd81ffc2d33124fe98024",
+    "sha256": "759bb95b0cd6c75bfce910f003b26a2d95ed3c94ef1a20dcfd4c89a0569f2016"
+  },
+  {
+    "profile": "speex",
+    "role": "root",
+    "dll": "libspeex-1.dll",
+    "probe": "speex_encode_int",
+    "package": "mingw-w64-ucrt-x86_64-speex-1.2.1-1-any.pkg.tar.zst",
+    "archive_sha256": "bed78c12555879a6463a6585b01fea72746143c0e98d7015ae99b8e9bb8daba4",
+    "sha256": "70517dd82e962c0956f0e8d3bb700cd7ecc62b8c08741b35d71f2e95d601621d"
+  },
+  {
+    "profile": "webp",
+    "role": "root",
+    "dll": "libwebp-7.dll",
+    "probe": "WebPEncode",
+    "package": "mingw-w64-ucrt-x86_64-libwebp-1.6.0-1-any.pkg.tar.zst",
+    "archive_sha256": "34ff8396c403d484c8777ad49ad0fc06dfb94fadf6f14bcf84d50c45bc6fd17e",
+    "sha256": "8dfe40c4e0abc90ddf18f080898987e01253d099b2b2d6daf7db521e55c00446"
+  },
+  {
+    "profile": "libass",
+    "role": "root",
+    "dll": "libass-9.dll",
+    "probe": "ass_render_frame",
+    "package": "mingw-w64-ucrt-x86_64-libass-0.17.5-1-any.pkg.tar.zst",
+    "archive_sha256": "4385fd47a77784478878f0f03f2d9afa59a5ac71facb7cad1dfe19c555e75762",
+    "sha256": "cb2b46133b3bd9630384148bd7229e987af9703208d4329fc2215f4170b8dc6b"
+  },
+  {
+    "profile": "aom",
+    "role": "root",
+    "dll": "libaom.dll",
+    "probe": "aom_codec_decode",
+    "package": "mingw-w64-ucrt-x86_64-aom-3.15.3-1-any.pkg.tar.zst",
+    "archive_sha256": "0fcdc93058a9b937e4f4faa0d6b03aa901c2ef568f5bb68ed88bd9c05a7a33f7",
+    "sha256": "9b2bf9122f924b9ad7f9c2be31133758331fd7a7fd33261a63a6d620b31f1883"
+  },
+  {
+    "profile": "libvorbis",
+    "role": "root",
+    "dll": "libvorbis-0.dll",
+    "probe": "vorbis_synthesis",
+    "package": "mingw-w64-ucrt-x86_64-libvorbis-1.3.7-3-any.pkg.tar.zst",
+    "archive_sha256": "d013d2c7489b175299f9ea8bd9b70cf456337943b0f13e6eb470beb6c3fc251f",
+    "sha256": "d1b40d7f33171ccb8cd2a238bea36c01176c54de5bf22afae332fb33f26a008f"
+  },
+  {
+    "profile": "x264",
+    "role": "root",
+    "dll": "libx264-164.dll",
+    "probe": "x264_encoder_encode",
+    "package": "mingw-w64-ucrt-x86_64-libx264-0.164.r3161.a354f11-3-any.pkg.tar.zst",
+    "archive_sha256": "ffcd4ccc20f839a4f9d14c168bf5c11424d14c4aca59629e7ca396ad4e7ebc9e",
+    "sha256": "cb41fa0ad4e1c38a99a1eba75e909441de07936454eee7bbd666196e14771873"
+  },
+  {
+    "profile": "twolame",
+    "role": "root",
+    "dll": "libtwolame-0.dll",
+    "probe": "twolame_encode_buffer_interleaved",
+    "package": "mingw-w64-ucrt-x86_64-twolame-0.4.0-3-any.pkg.tar.zst",
+    "archive_sha256": "e8094a54e83f34f15b779b383e33f75b65e777912479c0787dacf6d34c366c92",
+    "sha256": "cdf1f7ab897135ffee0bae5e2e732e8540afcd343aeb91750450f55cc82afce4"
+  },
+  {
+    "profile": "openjpeg2",
+    "role": "root",
+    "dll": "libopenjp2-7.dll",
+    "probe": "opj_encode",
+    "package": "mingw-w64-ucrt-x86_64-openjpeg2-2.5.4-2-any.pkg.tar.zst",
+    "archive_sha256": "2a4c148052b6f8e47abe5e98b29fd8942e2e3c17722ff00f172b1630897a10b9",
+    "sha256": "94f9507828d391cf96d700d34918114f1c1e03f91dd1243a19275e0435690925"
+  },
+  {
+    "profile": "libass",
+    "role": "dependency",
+    "dll": "libfreetype-6.dll",
+    "probe": "FT_Load_Glyph",
+    "package": "mingw-w64-ucrt-x86_64-freetype-2.15.0-1-any.pkg.tar.zst",
+    "archive_sha256": "a9a691f71d1a553099c54ca666e611abfb2b4ff08dae24f2a5af72e22a7e5feb",
+    "sha256": "19604dde573cbb8a13053fc231eee99b91cd972e0e9a3e1465f44ad6985e83ee"
+  },
+  {
+    "profile": "libass",
+    "role": "dependency",
+    "dll": "libfribidi-0.dll",
+    "probe": "fribidi_reorder_line",
+    "package": "mingw-w64-ucrt-x86_64-fribidi-1.0.18-1-any.pkg.tar.zst",
+    "archive_sha256": "4837d3626349c617aaa2db3d116f9b7ea208b11644f507a6a83eab36bb3ac920",
+    "sha256": "4c775e98b38991c93affaf71f088306b37fd2c0d94ff8a90c4906db4669746c9"
+  },
+  {
+    "profile": "libass",
+    "role": "dependency",
+    "dll": "libunibreak-7.dll",
+    "probe": "set_linebreaks_utf32",
+    "package": "mingw-w64-ucrt-x86_64-libunibreak-7.0-1-any.pkg.tar.zst",
+    "archive_sha256": "de657828b41248a2fd67fa6e8348402a61ef130b0444f1f006c6545c43ad86d8",
+    "sha256": "f1f4bb5b5bb3dbf8d142df3012f13e4b5b0246565496d43718a6f33321e96283"
+  },
+  {
+    "profile": "libvorbis",
+    "role": "dependency",
+    "dll": "libogg-0.dll",
+    "probe": "oggpack_readinit",
+    "package": "mingw-w64-ucrt-x86_64-libogg-1.3.6-1-any.pkg.tar.zst",
+    "archive_sha256": "110a34239e8f122da15e041b2601e2f3c6d4c909d738bdf978700601e0f64449",
+    "sha256": "2f102fba6f2a49516be85cb2643f6a9ba394dc5657aedb3ea235b6603c12d3d2"
+  }
+]

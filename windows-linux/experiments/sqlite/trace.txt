@@ -1,0 +1,14 @@
+PASS official Windows DLL process attach, constant table r--p
+PASS 698738 sqlite3.dll 2967023 unchanged .text bytes libsqlite3.so.0 private ELF
+PASS 698738 liblmdb.dll 86056 unchanged .text bytes liblmdb.so.0 private ELF
+PASS 698738 libyaml.dll 132496 unchanged .text bytes libyaml-0.so.2 private ELF
+PASS 698738 sqlite3_step hardware hits 1 internal 114 TID [698738]
+PASS 698738 mdb_get hardware hits 1 internal 0 TID [698738]
+PASS 698738 yaml_parser_parse hardware hits 1 internal 0 TID [698738]
+PASS 698738 sqlite3.dll 2967023 unchanged .text bytes libsqlite3.so.0 private ELF
+PASS 698738 sqlite3_result_text hardware hits 1 internal 0 TID [698738]
+PASS same-thread catalog order sqlite3_step -> mdb_get -> yaml_parser_parse -> sqlite3_result_text
+[Inferior 1 (process 698738) exited normally]
+PASS 698738 official PE entry hardware hits 2 internal 0 TID [698738]
+PASS original PE entry attached and detached on main thread
+PASS verified active destinations official

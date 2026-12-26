@@ -1,0 +1,8 @@
+Crosscall registered_cleanup 1
+Crosscall startup_initializer 2
+Crosscall rand_s 2
+Crosscall yajl_alloc 1
+Crosscall yajl_parse 1
+Crosscall yajl_complete_parse 1
+Crosscall yajl_free 1
+Crosscall startup_cleanup 1
